@@ -1,0 +1,44 @@
+# History files
+.Rhistory
+.Rapp.history
+
+# Session Data files
+.RData
+.RDataTmp
+
+# User-specific files
+.Ruserdata
+
+# Output files from R CMD build / check
+/*.tar.gz
+/*.Rcheck/
+
+# RStudio files
+.Rproj.user/
+
+# Rendered outputs & figures
+*.html
+*.pdf
+*.png
+*.emf
+*.jpg
+*.svg
+
+# knitr and R markdown cache
+*_cache/
+/cache/
+*.utf8.md
+*.knit.md
+
+# Data files
+Data/*.rds
+Data/*.rda
+Data/*.h5
+Data/*.h5ad
+Data/*.gz
+Data/*.csv
+Data/*.tsv
+
+# OS files
+**/.DS_Store
+Thumbs.db
